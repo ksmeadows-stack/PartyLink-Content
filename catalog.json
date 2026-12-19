@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "packages": [
+    {
+      "editionId": "demo-2027",
+      "revision": 3,
+      "bytes": 10409,
+      "url": "https://ksmeadows-stack.github.io/PartyLink-Content/packages/demo-2027-r3.partylink.json",
+      "sha256": "482622c7b16328384f5ce78733f6d8745245ca3c0f098dca7feae05b914c0a50",
+      "coverage": [
+        "achievements",
+        "artwork",
+        "quests",
+        "schedule",
+        "street"
+      ]
+    }
+  ]
+}
